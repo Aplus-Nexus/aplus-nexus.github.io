@@ -55,50 +55,30 @@
 
     <!-- Navigation Bar -->
     <header class="top-nav">
-        <div class="top-nav-container">
-            <a href="../index.html" class="homepage-link">Homepage</a>
-            
-            <!-- Main Navigation Menu -->
-            <nav class="main-nav" id="main-nav">
-                <a href="../index.html"><span data-i18n="nav.home">首页</span></a>
-                <a href="../index.html#about"><span data-i18n="nav.about">关于</span></a>
-                <a href="../index.html#publications"><span data-i18n="nav.publications">论文</span></a>
-                <a href="index.html" class="active"><span data-i18n="nav.blog">博客</span></a>
-                <a href="../index.html#honors"><span data-i18n="nav.awards">荣誉</span></a>
-            </nav>
-            
-            <!-- Mobile Menu Toggle -->
-            <button class="mobile-menu-toggle" id="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="main-nav">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-        </div>
-    </header>
-
-    <!-- Blog Header -->
-    <div class="blog-header">
-        <h1 data-i18n="blog.title">博客</h1>
-        <p data-i18n="blog.subtitle">多模态 AI、评测协议与可复现研究</p>
+    <div class="top-nav-container">
+      <a href="/" class="homepage-link"><span class="zh-copy">万家骏</span><span class="en-copy">Jiajun Wan</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="主导航 / Main navigation">
+        <a href="/#about" data-i18n="nav.about">关于</a>
+        <a href="/#updates" data-i18n="nav.updates">动态</a>
+        <a href="/#publications" data-i18n="nav.publications">论文</a>
+        <a href="/#honors" data-i18n="nav.awards">荣誉</a>
+        <a href="/blog/" class="active" aria-current="page" data-i18n="nav.blog">博客</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题 / Toggle theme" title="切换主题">
+          <i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i>
+        </button>
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="切换到英文 / Switch to English" title="语言 / Language">EN</button>
+        <button class="mobile-menu-toggle" id="menu-toggle" type="button" aria-label="打开菜单 / Open menu" aria-expanded="false" aria-controls="main-nav">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <!-- Blog Categories -->
-    <div class="blog-categories" id="blog-categories">
-        <button class="blog-category-tag active" data-category="all">全部</button>
-        <button class="blog-category-tag" data-category="research">研究</button>
-    </div>
-
-    <!-- Blog Content Wrapper -->
-    <div class="wrapper" style="display: block; max-width: 900px;">
-        
-        <!-- Blog List -->
-        <div class="blog-list blog-list--single" id="blog-list">
-            <a href="posts/multimodal-benchmark-comparability.html" class="blog-card">
-              <h3 class="blog-card-title" data-i18n="blog.title.first">分数更高就一定更强吗？多模态评测如何比较</h3>
-              <p class="blog-card-excerpt" data-i18n="blog.excerpt.first">用 Video-MME-v2 的可复算排名反转案例，说明计分规则、输入模态与评测协议如何影响结论，并给出开源检查工具。</p>
-              <div class="blog-card-meta"><time datetime="2026-12-31">2026-12-31</time><span class="blog-card-category" data-i18n="blogcat.research">研究</span></div>
-            </a>
-        </div>
-    </div>
-
+<main class="reading-layout blog-index-layout"><aside class="reading-sidebar" aria-label="Blog navigation"><div class="reading-sidebar-inner"><span class="sidebar-kicker">APLUS NEXUS / NOTES</span><h2><span class="zh-copy">研究笔记</span><span class="en-copy">Research notes</span></h2><nav class="article-toc" aria-label="Browse notes"><a href="/blog/" aria-current="page"><span class="toc-num">01</span><span class="zh-copy">全部文章</span><span class="en-copy">All articles</span></a><a href="#research"><span class="toc-num">02</span><span class="zh-copy">多模态评测</span><span class="en-copy">Multimodal evaluation</span></a></nav><div class="sidebar-bottom"><a href="/#publications"><span class="zh-copy">论文与研究 ↗</span><span class="en-copy">Publications ↗</span></a><a href="/feed.xml">RSS</a></div></div></aside>
+<section class="blog-index-main" id="research"><header class="blog-index-header"><span class="sidebar-kicker">RESEARCH NOTES / 01</span><h1 data-i18n="blog.title">博客</h1><p data-i18n="blog.subtitle">多模态 AI、评测协议与可复现研究</p></header>
+<div class="blog-list blog-list--single" id="blog-list"><a href="posts/multimodal-benchmark-comparability.html" class="blog-card blog-featured"><img class="blog-card-cover" src="/pics/blog-metrics-cover.png" alt="Multimodal evaluation, two synthetic answer patterns" width="1440" height="756"><div class="blog-card-body"><h3 class="blog-card-title" data-i18n="blog.title.first">分数更高就一定更强吗？多模态评测如何比较</h3><p class="blog-card-excerpt" data-i18n="blog.excerpt.first">用 Video-MME-v2 的可复算排名反转案例，说明计分规则、输入模态与评测协议如何影响结论，并给出开源检查工具。</p><div class="blog-card-meta"><time datetime="2026-12-31">2026-12-31</time><span data-i18n="blogcat.research">研究</span></div></div></a></div></section></main>
     <!-- Footer -->
     <footer class="site-footer">
         <p>&copy; 2024&ndash;2026 万家骏 · Jiajun Wan. All rights reserved.</p>

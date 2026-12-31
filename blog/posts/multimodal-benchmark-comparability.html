@@ -7,16 +7,45 @@
 <meta property="og:title" content="When a Higher Accuracy Is Not a Better Score: Comparing Multimodal Benchmarks">
 <meta property="og:description" content="A worked Video-MME-v2 example shows how scores can reverse model rankings, with a practical protocol checklist and an open-source metadata checker.">
 <meta property="og:url" content="https://aplus-nexus.github.io/blog/posts/multimodal-benchmark-comparability.html">
-<meta property="og:image" content="https://aplus-nexus.github.io/pics/profile-banner-orbits.png">
+<meta property="og:image" content="https://aplus-nexus.github.io/pics/blog-metrics-cover.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="article:published_time" content="2026-12-31"><meta property="article:author" content="https://aplus-nexus.github.io/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"When a Higher Accuracy Is Not a Better Score: Comparing Multimodal Benchmarks","description":"A worked Video-MME-v2 example shows how scores can reverse model rankings, with a practical protocol checklist and an open-source metadata checker.","author":{"@type":"Person","@id":"https://aplus-nexus.github.io/#person","name":"Jiajun Wan","alternateName":"万家骏","url":"https://aplus-nexus.github.io/","sameAs":["https://github.com/Aplus-Nexus","https://scholar.google.com/citations?user=kysk1N0AAAAJ"]},"datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://aplus-nexus.github.io/blog/posts/multimodal-benchmark-comparability.html"},"url":"https://aplus-nexus.github.io/blog/posts/multimodal-benchmark-comparability.html","image":"https://aplus-nexus.github.io/pics/profile-banner-orbits.png","publisher":{"@type":"Person","name":"Jiajun Wan","url":"https://aplus-nexus.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"When a Higher Accuracy Is Not a Better Score: Comparing Multimodal Benchmarks","description":"A worked Video-MME-v2 example shows how scores can reverse model rankings, with a practical protocol checklist and an open-source metadata checker.","author":{"@type":"Person","@id":"https://aplus-nexus.github.io/#person","name":"Jiajun Wan","alternateName":"万家骏","url":"https://aplus-nexus.github.io/","sameAs":["https://github.com/Aplus-Nexus","https://scholar.google.com/citations?user=kysk1N0AAAAJ"]},"datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://aplus-nexus.github.io/blog/posts/multimodal-benchmark-comparability.html"},"url":"https://aplus-nexus.github.io/blog/posts/multimodal-benchmark-comparability.html","image":"https://aplus-nexus.github.io/pics/blog-metrics-cover.png","publisher":{"@type":"Person","name":"Jiajun Wan","url":"https://aplus-nexus.github.io/"}}</script>
 <link rel="alternate" type="application/rss+xml" title="Jiajun Wan Research Notes" href="https://aplus-nexus.github.io/feed.xml">
-<script>(function(){try{var t=localStorage.getItem('site-theme');if(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}})()</script>
+<script>(function(){try{var t=localStorage.getItem('site-theme');if(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var l=localStorage.getItem('site-lang')||((navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en');document.documentElement.setAttribute('data-lang',l)}catch(e){}})()</script>
 <link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head><body><div class="progress-bar" aria-hidden="true"></div>
-<header class="top-nav"><div class="top-nav-container"><a class="homepage-link" href="/">Jiajun Wan</a><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="/#about">About</a><a href="/#publications">Publications</a><a href="/blog/" class="active">Blog</a></nav><div class="nav-actions"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button><button class="mobile-menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><i class="fa-solid fa-bars"></i></button></div></div></header>
-<main><article class="research-article" lang="en"><header class="article-header"><a class="article-kicker" href="/blog/">RESEARCH NOTES / 01</a><h1>When a Higher Accuracy Is Not a Better Score: Comparing Multimodal Benchmarks</h1><p class="article-byline"><a href="/">Jiajun Wan</a> · Aplus Nexus · <time datetime="2026-12-31">December 31, 2026</time></p></header>
+<header class="top-nav">
+    <div class="top-nav-container">
+      <a href="/" class="homepage-link"><span class="zh-copy">万家骏</span><span class="en-copy">Jiajun Wan</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="主导航 / Main navigation">
+        <a href="/#about" data-i18n="nav.about">关于</a>
+        <a href="/#updates" data-i18n="nav.updates">动态</a>
+        <a href="/#publications" data-i18n="nav.publications">论文</a>
+        <a href="/#honors" data-i18n="nav.awards">荣誉</a>
+        <a href="/blog/" class="active" aria-current="page" data-i18n="nav.blog">博客</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题 / Toggle theme" title="切换主题">
+          <i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i>
+        </button>
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="切换到英文 / Switch to English" title="语言 / Language">EN</button>
+        <button class="mobile-menu-toggle" id="menu-toggle" type="button" aria-label="打开菜单 / Open menu" aria-expanded="false" aria-controls="main-nav">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+<main class="reading-layout"><aside class="reading-sidebar" aria-label="Article navigation"><div class="reading-sidebar-inner"><a class="sidebar-kicker" href="/blog/"><span class="zh-copy">← 研究笔记</span><span class="en-copy">← Research notes</span></a><h2><span class="zh-copy">文章目录</span><span class="en-copy">On this page</span></h2><nav class="article-toc" aria-label="Article contents">
+<a href="#rank-reversal"><span class="toc-num">01</span><span class="en-copy">Scoring rule &amp; ranking</span><span class="zh-copy">计分与排名</span></a>
+<a href="#inputs"><span class="toc-num">02</span><span class="en-copy">Input evidence</span><span class="zh-copy">输入证据</span></a>
+<a href="#checklist"><span class="toc-num">03</span><span class="en-copy">Protocol checklist</span><span class="zh-copy">协议核对清单</span></a>
+<a href="#offline-check"><span class="toc-num">04</span><span class="en-copy">Offline checker</span><span class="zh-copy">离线检查工具</span></a>
+<a href="#takeaway"><span class="toc-num">05</span><span class="en-copy">Takeaway</span><span class="zh-copy">结论</span></a>
+<a href="#zh-summary"><span class="toc-num">06</span><span>中文摘要</span></a>
+<a href="#references"><span class="toc-num">07</span><span class="en-copy">References</span><span class="zh-copy">参考资料</span></a>
+</nav><div class="sidebar-bottom"><a href="https://github.com/Aplus-Nexus/awesome-multimodal-evaluation-protocols"><span class="en-copy">↗ Code &amp; examples</span><span class="zh-copy">↗ 代码与示例</span></a><a href="/feed.xml">RSS</a></div></div></aside><article class="research-article" lang="en"><header class="article-header"><a class="article-kicker" href="/blog/">RESEARCH NOTES / 01</a><h1>When a Higher Accuracy Is Not a Better Score: Comparing Multimodal Benchmarks</h1><p class="article-byline"><a href="/">Jiajun Wan</a> · Aplus Nexus · <time datetime="2026-12-31">December 31, 2026</time></p></header>
+<figure class="article-cover"><img src="/pics/blog-metrics-cover.png" width="1440" height="756" alt="Synthetic answer patterns: model A answers 3, 3, 3 of four; model B answers 4, 4, 0. Blue and orange orbital contours."></figure>
 <div class="article-content">
 <p class="article-deck">Two model reports can cite the same benchmark and express results as percentages, yet those percentages can measure different outcomes. Before interpreting a gap as a gain in capability, check whether the models received the same evidence and were judged by the same rule. The benchmark name alone is not enough.</p>
 <p>A benchmark score is the outcome of a model <strong>and an evaluation protocol</strong>: the selected data, input construction, inference settings, answer extraction, and aggregation rule. Changing the protocol changes the interpretation of the number. This note uses Video-MME-v2 to show why, and ends with a small open-source tool for checking the recorded conditions before comparing results.</p>
@@ -26,6 +55,7 @@
 <div class="table-scroll" tabindex="0" role="region" aria-label="Synthetic ranking reversal example">
 <table><caption>Illustrative, synthetic results; not model measurements.</caption><thead><tr><th scope="col">Synthetic model</th><th scope="col">Correct answers in three groups</th><th scope="col">Accuracy</th><th scope="col">Mean relevance score</th></tr></thead>
 <tbody><tr><th scope="row">A</th><td>3, 3, 3</td><td><strong>75.00%</strong></td><td>56.25%</td></tr><tr><th scope="row">B</th><td>4, 4, 0</td><td>66.67%</td><td><strong>66.67%</strong></td></tr></tbody></table></div>
+<figure class="article-figure"><img src="/pics/blog-rank-reversal.svg" alt="Ranking reversal: model A accuracy 75%, relevance 56.25%; model B accuracy and relevance 66.67%." width="960" height="510" loading="lazy"><figcaption>Synthetic scores computed using the relevance-group rule; not real model results.</figcaption></figure>
 <p>A answers nine of twelve questions correctly; B answers eight. But B completes two groups, which the non-linear metric rewards enough to reverse the ranking. The two measures are not interchangeable: one captures the fraction of correct answers, while the other gives more weight to concentrated correctness within related groups. Which one matters depends on what we want the model to do. The choice of metric is part of the research question.</p>
 <aside class="article-note"><strong>Scope:</strong> This constructed arithmetic example uses only the relevance part of the official implementation. Logic groups have additional dependency rules. It neither recreates the full benchmark nor establishes any actual model’s performance.</aside>
 <h2 id="inputs">The input can change the problem, too</h2>

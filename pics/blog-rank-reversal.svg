@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" role="img" aria-labelledby="title desc">
+<title id="title">Ranking reversal under different scoring rules</title>
+<desc id="desc">Model A accuracy 75 percent and relevance score 56.25 percent. Model B accuracy and relevance score both 66.67 percent. A ranks higher on accuracy but lower on relevance. Synthetic, not measured.</desc>
+<rect width="960" height="510" rx="24" fill="#f7f4ec"/>
+<g fill="#101931" font-family="system-ui, sans-serif"><text x="50" y="57" font-size="28" font-weight="700">The ranking reverses.</text><text x="50" y="88" font-size="16" fill="#6b6875">Same hypothetical answers · different aggregation rules</text></g>
+<g stroke="#ded8cd" stroke-width="1" stroke-dasharray="3 7"><path d="M175 125H785 M175 185H785 M175 245H785 M175 305H785 M175 365H785 M175 425H785"/></g>
+<g font-size="14" font-family="system-ui, sans-serif" fill="#6b6875" text-anchor="end"><text x="164" y="130">100</text><text x="164" y="190">80</text><text x="164" y="250">60</text><text x="164" y="310">40</text><text x="164" y="370">20</text><text x="164" y="430">0</text></g>
+<g stroke-width="3" stroke-linecap="round"><path d="M230 200L730 256.25" stroke="#2544cf"/><path d="M230 225L730 225" stroke="#ef5028"/></g>
+<g fill="#2544cf"><circle cx="230" cy="200" r="10"/><circle cx="730" cy="256.25" r="10"/></g><g fill="#ef5028"><circle cx="230" cy="225" r="10"/><circle cx="730" cy="225" r="10"/></g>
+<g font-size="19" font-weight="700" font-family="system-ui, sans-serif"><text x="249" y="191" fill="#2544cf">A · 75.00%</text><text x="249" y="250" fill="#c43b19">B · 66.67%</text><text x="711" y="213" text-anchor="end" fill="#c43b19">B · 66.67%</text><text x="711" y="286" text-anchor="end" fill="#2544cf">A · 56.25%</text></g>
+<g fill="#101931" font-family="system-ui, sans-serif" font-size="20" font-weight="600" text-anchor="middle"><text x="230" y="460">Per-question accuracy</text><text x="730" y="460">Mean relevance score</text></g>
+<text x="480" y="488" text-anchor="middle" fill="#6b6875" font-size="14" font-family="system-ui, sans-serif">Scale: 0 to 100 · synthetic example, not model measurements</text></svg>

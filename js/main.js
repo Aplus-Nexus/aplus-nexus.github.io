@@ -115,11 +115,10 @@
     }
 
     function applyLang(lang) {
-        lang = docEl.getAttribute('data-fixed-lang') || lang;
         if (!I18N[lang]) lang = 'zh';
         LANG = lang;
         docEl.setAttribute('data-lang', lang);
-        docEl.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        docEl.lang = docEl.getAttribute('data-fixed-lang') || (lang === 'zh' ? 'zh-CN' : 'en');
         var dict = I18N[lang];
 
         docEl.querySelectorAll('[data-i18n]').forEach(function (el) {
@@ -475,6 +474,13 @@
     /* =====================================================
      * Boot (script sits at end of <body>; DOM is ready)
      * ===================================================== */
+    var toc = document.querySelector('.research-article') ? document.querySelector('.article-toc') : null;
+    if (toc && 'IntersectionObserver' in window) {
+        var targets = Array.from(toc.querySelectorAll('a[href^="#"]')).map(function(a) { return [a, document.getElementById(a.getAttribute('href').slice(1))]; }).filter(function(x) { return x[1]; });
+        var mark = function(a) { targets.forEach(function(x) { x[0].classList.toggle('toc-current', x[0] === a); if(x[0]===a) x[0].setAttribute('aria-current','location'); else x[0].removeAttribute('aria-current'); }); };
+        var observe = new IntersectionObserver(function(entries) { entries.forEach(function(entry) { if(entry.isIntersecting) { var t=targets.find(function(x) { return x[1]===entry.target; }); if(t) mark(t[0]); } }); }, {rootMargin:'-20% 0px -65% 0px'});
+        targets.forEach(function(x) { observe.observe(x[1]); x[0].addEventListener('click',function(){mark(x[0]);}); });
+    }
     applyLang(currentLang());
     initLangToggle();
     initThemeToggle();
@@ -484,7 +490,7 @@
     initSmoothScroll();
     initBackToTop();
     initBibtexModal();
-    if (document.getElementById('blog-list')) BlogSystem.init();
+    if (document.getElementById('blog-list') && document.getElementById('blog-categories')) BlogSystem.init();
 
     // Export for debugging / external use
     window.AcademicSite = {
