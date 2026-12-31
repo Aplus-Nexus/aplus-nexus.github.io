@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aplus-nexus.github.io/sitemap.xml

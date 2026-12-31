@@ -3,9 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Blog of Jiajun Wan - Personal notes on machine learning, NLP, and research">
+    <meta name="description" content="Research notes by Jiajun Wan on multimodal AI evaluation, reproducibility, and useful research tools.">
     <meta name="author" content="Jiajun Wan">
-    <title>Blog - 万家骏</title>
+    <title>Research Notes · Jiajun Wan | 万家骏</title>
+    <link rel="canonical" href="https://aplus-nexus.github.io/blog/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Research Notes · Jiajun Wan">
+<meta property="og:description" content="Multimodal AI, evaluation protocols, and reproducible research.">
+<meta property="og:url" content="https://aplus-nexus.github.io/blog/">
+<meta property="og:image" content="https://aplus-nexus.github.io/pics/profile-banner-orbits.png">
+<meta name="twitter:card" content="summary_large_image">
+    <link rel="alternate" type="application/rss+xml" title="Jiajun Wan Research Notes" href="https://aplus-nexus.github.io/feed.xml">
     
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,65 +77,26 @@
     <!-- Blog Header -->
     <div class="blog-header">
         <h1 data-i18n="blog.title">博客</h1>
-        <p data-i18n="blog.subtitle">记录学习笔记、研究思考和生活感悟</p>
+        <p data-i18n="blog.subtitle">多模态 AI、评测协议与可复现研究</p>
     </div>
 
     <!-- Blog Categories -->
     <div class="blog-categories" id="blog-categories">
         <button class="blog-category-tag active" data-category="all">全部</button>
-        <button class="blog-category-tag" data-category="pg">通用</button>
         <button class="blog-category-tag" data-category="research">研究</button>
-        <button class="blog-category-tag" data-category="pr">论文阅读</button>
-        <button class="blog-category-tag" data-category="thoughts">随笔</button>
     </div>
 
     <!-- Blog Content Wrapper -->
     <div class="wrapper" style="display: block; max-width: 900px;">
         
         <!-- Blog List -->
-        <div class="blog-list" id="blog-list">
-            
-            <!-- Blog Post 1 -->
-            <a href="posts/welcome.html" class="blog-card">
-                <h3 class="blog-card-title">Welcome to My Blog</h3>
-                <p class="blog-card-excerpt">Welcome to my personal blog where I share my thoughts on machine learning, AI safety, and research.</p>
-                <div class="blog-card-meta">
-                    <span class="blog-card-date">
-                        <i class="fa-regular fa-calendar"></i>
-                        2024-01-01
-                    </span>
-                    <span class="blog-card-category">General</span>
-                </div>
+        <div class="blog-list blog-list--single" id="blog-list">
+            <a href="posts/multimodal-benchmark-comparability.html" class="blog-card">
+              <h3 class="blog-card-title" data-i18n="blog.title.first">分数更高就一定更强吗？多模态评测如何比较</h3>
+              <p class="blog-card-excerpt" data-i18n="blog.excerpt.first">用 Video-MME-v2 的可复算排名反转案例，说明计分规则、输入模态与评测协议如何影响结论，并给出开源检查工具。</p>
+              <div class="blog-card-meta"><time datetime="2026-12-31">2026-12-31</time><span class="blog-card-category" data-i18n="blogcat.research">研究</span></div>
             </a>
-            
-            <!-- Blog Post 2 -->
-            <a href="posts/differential-privacy-notes.html" class="blog-card">
-                <h3 class="blog-card-title">Notes on Differential Privacy</h3>
-                <p class="blog-card-excerpt">Some notes on differential privacy theory and its applications in machine learning.</p>
-                <div class="blog-card-meta">
-                    <span class="blog-card-date">
-                        <i class="fa-regular fa-calendar"></i>
-                        2024-02-15
-                    </span>
-                    <span class="blog-card-category">Research</span>
-                </div>
-            </a>
-            
-            <!-- Blog Post 3 -->
-            <a href="posts/attention-mechanisms.html" class="blog-card">
-                <h3 class="blog-card-title">Understanding Attention Mechanisms</h3>
-                <p class="blog-card-excerpt">A deep dive into attention mechanisms in transformers and their theoretical properties.</p>
-                <div class="blog-card-meta">
-                    <span class="blog-card-date">
-                        <i class="fa-regular fa-calendar"></i>
-                        2024-03-10
-                    </span>
-                    <span class="blog-card-category">Paper Reading</span>
-                </div>
-            </a>
-            
         </div>
-        
     </div>
 
     <!-- Footer -->

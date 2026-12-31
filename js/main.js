@@ -42,10 +42,12 @@
             'award.4': '校级一等奖学金',
             'blog.title': '博客',
             'blog.viewall': '查看全部',
-            'blog.subtitle': '记录学习笔记、研究思考和生活感悟',
-            'blog.excerpt.1': '欢迎来到我的博客，这里记录我对机器学习和 AI 安全的研究与思考。',
-            'blog.excerpt.2': '关于差分隐私理论及其在机器学习中应用的笔记。',
-            'blog.excerpt.3': '深入剖析 Transformer 中注意力机制及其理论性质。',
+            'blog.subtitle': '多模态 AI、评测协议与可复现研究',
+            'blog.title.first': "分数更高就一定更强吗？多模态评测如何比较",
+            'blog.excerpt.first': "用 Video-MME-v2 的可复算排名反转案例，说明计分规则、输入模态与评测协议如何影响结论，并给出开源检查工具。",
+
+
+
             'blogcat.all': '全部',
             'blogcat.pg': '通用',
             'blogcat.research': '研究',
@@ -85,10 +87,12 @@
             'award.4': 'University First-Class Scholarship',
             'blog.title': 'Blog',
             'blog.viewall': 'View all',
-            'blog.subtitle': 'Notes on learning, research, and life',
-            'blog.excerpt.1': 'Welcome to my personal blog where I share my thoughts on machine learning, AI security, and research.',
-            'blog.excerpt.2': 'Some notes on differential privacy theory and its applications in machine learning.',
-            'blog.excerpt.3': 'A deep dive into attention mechanisms in transformers and their theoretical properties.',
+            'blog.subtitle': 'Multimodal AI, evaluation protocols, and reproducible research',
+            'blog.title.first': "When a Higher Accuracy Is Not a Better Score: Comparing Multimodal Benchmarks",
+            'blog.excerpt.first': "A worked Video-MME-v2 example shows how scores can reverse model rankings, with a practical protocol checklist and an open-source metadata checker.",
+
+
+
             'blogcat.all': 'All',
             'blogcat.pg': 'General',
             'blogcat.research': 'Research',
@@ -111,6 +115,7 @@
     }
 
     function applyLang(lang) {
+        lang = docEl.getAttribute('data-fixed-lang') || lang;
         if (!I18N[lang]) lang = 'zh';
         LANG = lang;
         docEl.setAttribute('data-lang', lang);
@@ -408,12 +413,10 @@
      * ===================================================== */
     var BlogSystem = {
         posts: [
-            { title: 'Welcome to My Blog', slug: 'welcome', date: '2024-01-01', cat: 'pg', excerptKey: 'blog.excerpt.1' },
-            { title: 'Notes on Differential Privacy', slug: 'differential-privacy-notes', date: '2024-02-15', cat: 'research', excerptKey: 'blog.excerpt.2' },
-            { title: 'Understanding Attention Mechanisms', slug: 'attention-mechanisms', date: '2024-03-10', cat: 'pr', excerptKey: 'blog.excerpt.3' }
+            { titleKey: 'blog.title.first', slug: 'multimodal-benchmark-comparability', date: '2026-12-31', cat: 'research', excerptKey: 'blog.excerpt.first' }
         ],
 
-        categories: ['all', 'pg', 'research', 'pr', 'thoughts'],
+        categories: ['all', 'research'],
 
         label: function (cat) {
             return (I18N[LANG] && I18N[LANG]['blogcat.' + cat]) || cat;
@@ -434,7 +437,7 @@
             container.innerHTML = posts.map(function (post) {
                 return '' +
                     '<a href="posts/' + post.slug + '.html" class="blog-card">' +
-                    '<h3 class="blog-card-title">' + post.title + '</h3>' +
+                    '<h3 class="blog-card-title">' + (dict[post.titleKey] || '') + '</h3>' +
                     '<p class="blog-card-excerpt">' + (dict[post.excerptKey] || '') + '</p>' +
                     '<div class="blog-card-meta">' +
                     '<span class="blog-card-date"><i class="fa-regular fa-calendar"></i>' + post.date + '</span>' +
