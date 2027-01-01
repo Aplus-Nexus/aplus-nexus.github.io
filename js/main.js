@@ -43,8 +43,10 @@
             'blog.title': '博客',
             'blog.viewall': '查看全部',
             'blog.subtitle': '多模态 AI、评测协议与可复现研究',
-            'blog.title.first': "分数更高就一定更强吗？多模态评测如何比较",
-            'blog.excerpt.first': "用 Video-MME-v2 的可复算排名反转案例，说明计分规则、输入模态与评测协议如何影响结论，并给出开源检查工具。",
+            'blog.title.second': "Video-MME-v2 音视频与纯画面能公平比较吗？",
+            'blog.excerpt.second': "以 DeepMind 真实模型卡为例，核查 Gemini Helium 等模型的输入差异、分组分数与可复用评测协议。",
+            'blog.title.first': "Video-MME-v2：Group Score 与 Accuracy 为何会反转排名？",
+            'blog.excerpt.first': "用可复算排名反转例子解释 Video-MME-v2 分组计分与准确率的区别，并给出可执行的协议核对清单。",
 
 
 
@@ -88,8 +90,10 @@
             'blog.title': 'Blog',
             'blog.viewall': 'View all',
             'blog.subtitle': 'Multimodal AI, evaluation protocols, and reproducible research',
-            'blog.title.first': "When a Higher Accuracy Is Not a Better Score: Comparing Multimodal Benchmarks",
-            'blog.excerpt.first': "A worked Video-MME-v2 example shows how scores can reverse model rankings, with a practical protocol checklist and an open-source metadata checker.",
+            'blog.title.second': "Video-MME-v2 Audio vs Frames Only: A Gemini Helium Model Card Audit",
+            'blog.excerpt.second': "Can Gemini Helium and frames-only Video-MME-v2 scores be compared fairly? Audit the published group scores, input modalities and protocol metadata.",
+            'blog.title.first': "Video-MME-v2 Group Score vs Accuracy: When Rankings Reverse",
+            'blog.excerpt.first': "Video-MME-v2 group score vs accuracy explained with a worked ranking reversal, relevance-group formula, protocol checklist and offline checker.",
 
 
 
@@ -412,6 +416,7 @@
      * ===================================================== */
     var BlogSystem = {
         posts: [
+            { titleKey: 'blog.title.second', slug: 'video-mme-v2-audio-vs-frames', date: '2027-01-01', cat: 'research', excerptKey: 'blog.excerpt.second' },
             { titleKey: 'blog.title.first', slug: 'multimodal-benchmark-comparability', date: '2026-12-31', cat: 'research', excerptKey: 'blog.excerpt.first' }
         ],
 

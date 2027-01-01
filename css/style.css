@@ -304,3 +304,7 @@ section.pre-animate { opacity: 0; transform: translateY(18px); } section.is-visi
 @media (max-width: 900px) { .reading-layout{gap:1.8rem;grid-template-columns:minmax(160px,190px) minmax(0,1fr);} }
 @media (max-width: 720px) { .reading-layout {display:block;width:calc(100% - 1.35rem);padding-top:calc(var(--nav-height) + 1.2rem);} .reading-sidebar {position:static;margin:0 0 1.4rem;} .reading-sidebar-inner {padding:.8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);} .reading-sidebar h2 {font-size:1rem;margin:.5rem 0;} .article-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.15rem;} .article-toc a{font-size:.75rem;padding:.36rem .35rem;} .sidebar-bottom{flex-direction:row;justify-content:space-between;margin-top:.5rem;padding-top:.5rem;} .blog-index-header h1{font-size:2.1rem;} .article-cover{margin-bottom:1.15rem;} }
 @media(min-width:721px){#blog-preview .blog-card{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);column-gap:1rem;align-items:start;}#blog-preview .blog-preview-cover{grid-row:1/4;align-self:center;margin:0;}#blog-preview .blog-card-meta{align-self:end;}}
+
+/* Profile social hub: a single destination for blog readers. */
+#social{scroll-margin-top:calc(var(--nav-height) + 1rem)}
+#social .sidebar-kicker{margin:.65rem 0 .35rem;padding:0 .65rem;}

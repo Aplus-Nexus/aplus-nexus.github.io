@@ -1,0 +1,286 @@
+{
+  "checked_at": "2027-01-01",
+  "source": "https://deepmind.google/models/model-cards/gemini-helium/#evaluation",
+  "methods": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf#page=3",
+  "commit": "41f014a20b89a2b29614aaee571a763761ff7595",
+  "checker_sha256": "1175dff7aa3c7eeae9e825747800aff6064fdea17e2f3facfd909d9ebc0807d5",
+  "records": {
+    "helium": {
+      "benchmark": "video-mme",
+      "edition": "v2",
+      "dataset_revision": null,
+      "sample_set": null,
+      "metric": "group-score",
+      "unit": "percent",
+      "aggregation": "group",
+      "modality": "video+audio",
+      "sampling": null,
+      "prompt": null,
+      "evaluator_revision": null,
+      "parser": null,
+      "generation": null,
+      "backend": null,
+      "missing_policy": null,
+      "record_id": "deepmind-20261218-helium",
+      "model_revision": null
+    },
+    "hydrogen": {
+      "benchmark": "video-mme",
+      "edition": "v2",
+      "dataset_revision": null,
+      "sample_set": null,
+      "metric": "group-score",
+      "unit": "percent",
+      "aggregation": "group",
+      "modality": "video+audio",
+      "sampling": null,
+      "prompt": null,
+      "evaluator_revision": null,
+      "parser": null,
+      "generation": null,
+      "backend": null,
+      "missing_policy": null,
+      "record_id": "deepmind-20261218-hydrogen",
+      "model_revision": null
+    },
+    "terra": {
+      "benchmark": "video-mme",
+      "edition": "v2",
+      "dataset_revision": null,
+      "sample_set": null,
+      "metric": "group-score",
+      "unit": "percent",
+      "aggregation": "group",
+      "modality": "frames-only",
+      "sampling": null,
+      "prompt": null,
+      "evaluator_revision": null,
+      "parser": null,
+      "generation": null,
+      "backend": null,
+      "missing_policy": null,
+      "record_id": "deepmind-20261218-terra",
+      "model_revision": null
+    },
+    "sonnet": {
+      "benchmark": "video-mme",
+      "edition": "v2",
+      "dataset_revision": null,
+      "sample_set": null,
+      "metric": "group-score",
+      "unit": "percent",
+      "aggregation": "group",
+      "modality": "frames-only",
+      "sampling": null,
+      "prompt": null,
+      "evaluator_revision": null,
+      "parser": null,
+      "generation": null,
+      "backend": null,
+      "missing_policy": null,
+      "record_id": "deepmind-20261218-sonnet",
+      "model_revision": null
+    }
+  },
+  "reported_scores_percent": {
+    "helium": 64.6,
+    "hydrogen": 64.1,
+    "terra": 56.7,
+    "sonnet": 49.0
+  },
+  "results": [
+    {
+      "status": "not-protocol-matched",
+      "left": "deepmind-20261218-helium",
+      "right": "deepmind-20261218-terra",
+      "different_protocol_fields": [
+        {
+          "field": "modality",
+          "left": "video+audio",
+          "right": "frames-only"
+        }
+      ],
+      "unknown_fields": [
+        {
+          "field": "dataset_revision",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "sample_set",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "sampling",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "prompt",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "evaluator_revision",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "parser",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "generation",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "backend",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "missing_policy",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "model_revision",
+          "left": null,
+          "right": null
+        }
+      ],
+      "different_models": false,
+      "note": "Exact comparison of caller-supplied metadata only; semantic equivalence, correctness, actual sample coverage, and reproducibility are unverified."
+    },
+    {
+      "status": "not-protocol-matched",
+      "left": "deepmind-20261218-hydrogen",
+      "right": "deepmind-20261218-sonnet",
+      "different_protocol_fields": [
+        {
+          "field": "modality",
+          "left": "video+audio",
+          "right": "frames-only"
+        }
+      ],
+      "unknown_fields": [
+        {
+          "field": "dataset_revision",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "sample_set",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "sampling",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "prompt",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "evaluator_revision",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "parser",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "generation",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "backend",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "missing_policy",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "model_revision",
+          "left": null,
+          "right": null
+        }
+      ],
+      "different_models": false,
+      "note": "Exact comparison of caller-supplied metadata only; semantic equivalence, correctness, actual sample coverage, and reproducibility are unverified."
+    },
+    {
+      "status": "insufficient-metadata",
+      "left": "deepmind-20261218-helium",
+      "right": "deepmind-20261218-hydrogen",
+      "different_protocol_fields": [],
+      "unknown_fields": [
+        {
+          "field": "dataset_revision",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "sample_set",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "sampling",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "prompt",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "evaluator_revision",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "parser",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "generation",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "backend",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "missing_policy",
+          "left": null,
+          "right": null
+        },
+        {
+          "field": "model_revision",
+          "left": null,
+          "right": null
+        }
+      ],
+      "different_models": false,
+      "note": "Exact comparison of caller-supplied metadata only; semantic equivalence, correctness, actual sample coverage, and reproducibility are unverified."
+    }
+  ],
+  "scope": "Publisher-reported scores and offline metadata comparison only; no model inference, no benchmark data, no claim of independent reproduction or audio causality."
+}

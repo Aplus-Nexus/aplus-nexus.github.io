@@ -13,7 +13,7 @@
   <meta property="og:image" content="https://aplus-nexus.github.io/pics/profile_pic.jpg">
   <title>万家骏（Jiajun Wan）</title>
   <link rel="canonical" href="https://aplus-nexus.github.io/">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://aplus-nexus.github.io/#person","name":"Jiajun Wan","alternateName":"万家骏","url":"https://aplus-nexus.github.io/","sameAs":["https://github.com/Aplus-Nexus","https://scholar.google.com/citations?user=kysk1N0AAAAJ"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://aplus-nexus.github.io/#person","name":"Jiajun Wan","alternateName":"万家骏","url":"https://aplus-nexus.github.io/","sameAs":["https://github.com/Aplus-Nexus","https://scholar.google.com/citations?user=kysk1N0AAAAJ"],"affiliation":{"@type":"Organization","name":"Aplus Nexus","url":"https://github.com/Aplus-Nexus","sameAs":["https://space.bilibili.com/83721608","https://www.xiaohongshu.com/user/profile/65546f5f0000000002028ac0"]}}</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -86,10 +86,11 @@
         <p><i class="fa-solid fa-location-dot"></i><span class="zh-copy">广州，中国</span><span class="en-copy">Guangzhou, China</span></p>
       </div>
 
-      <div class="social-links">
+      <div class="social-links" id="social"><p class="sidebar-kicker"><span class="zh-copy">关注我的内容</span><span class="en-copy">FOLLOW MY WORK</span></p>
         <ul>
           <li><a href="https://github.com/Aplus-Nexus" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i>GitHub · Aplus-Nexus</a></li>
           <li><a href="https://github.com/MMAC" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-people-group"></i>MMAC Organization</a></li>
+          <li><a href="https://space.bilibili.com/83721608" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-bilibili"></i>Bilibili · Aplus云组会</a></li>
           <li><a href="https://www.xiaohongshu.com/user/profile/65546f5f0000000002028ac0" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-book-open"></i>@Aplus云组会</a></li>
           <li><a href="https://scholar.google.com/citations?user=kysk1N0AAAAJ" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap"></i>Google Scholar</a></li>
         </ul>
@@ -174,9 +175,10 @@
       <section id="blog-preview" data-animate>
         <div class="section-label"><span>06</span><span data-i18n="blog.title">博客</span><a class="view-all" href="/blog/" data-i18n="blog.viewall">查看全部 <i class="fa-solid fa-angle-right"></i></a></div>
         <div class="blog-list blog-list--single">
-          <a href="blog/posts/multimodal-benchmark-comparability.html" class="blog-card">
-            <img class="blog-preview-cover" src="pics/blog-metrics-cover.png" width="1440" height="756" alt="Synthetic benchmark answer patterns" loading="lazy"><h3 class="blog-card-title" data-i18n="blog.title.first">分数更高就一定更强吗？多模态评测如何比较</h3>
-            <p class="blog-card-excerpt" data-i18n="blog.excerpt.first">用 Video-MME-v2 的可复算排名反转案例，说明计分规则、输入模态与评测协议如何影响结论，并给出开源检查工具。</p>
+          <a href="blog/posts/video-mme-v2-audio-vs-frames.html" class="blog-card"><img class="blog-preview-cover" src="/pics/blog-audio-frames.svg" width="1440" height="756" alt="Video+audio and frames-only evaluation conditions" loading="lazy"><h3 class="blog-card-title" data-i18n="blog.title.second">Video-MME-v2 音视频与纯画面能公平比较吗？</h3><p class="blog-card-excerpt" data-i18n="blog.excerpt.second">以 DeepMind 真实模型卡为例，核查 Gemini Helium 等模型的输入差异、分组分数与可复用评测协议。</p><div class="blog-card-meta"><time datetime="2027-01-01">2027-01-01</time><span data-i18n="blogcat.research">研究</span></div></a>
+<a href="blog/posts/multimodal-benchmark-comparability.html" class="blog-card">
+            <img class="blog-preview-cover" src="pics/blog-metrics-cover.png" width="1440" height="756" alt="Synthetic benchmark answer patterns" loading="lazy"><h3 class="blog-card-title" data-i18n="blog.title.first">Video-MME-v2：Group Score 与 Accuracy 为何会反转排名？</h3>
+            <p class="blog-card-excerpt" data-i18n="blog.excerpt.first">用可复算排名反转例子解释 Video-MME-v2 分组计分与准确率的区别，并给出可执行的协议核对清单。</p>
             <div class="blog-card-meta"><time datetime="2026-12-31">2026-12-31</time><span class="blog-card-category" data-i18n="blogcat.research">研究</span></div>
           </a>
         </div>
