@@ -43,6 +43,8 @@
             'blog.title': '博客',
             'blog.viewall': '查看全部',
             'blog.subtitle': '多模态 AI、评测协议与可复现研究',
+            'blog.title.third': "LLM 基准污染：用成对测试识别虚高分数",
+            'blog.excerpt.third': "用20组成对合成样例核查原题与改写题的分数差异，区分基准污染预警与训练数据泄漏证据。",
             'blog.title.second': "Video-MME-v2 音视频与纯画面能公平比较吗？",
             'blog.excerpt.second': "以 DeepMind 真实模型卡为例，核查 Gemini Helium 等模型的输入差异、分组分数与可复用评测协议。",
             'blog.title.first': "Video-MME-v2：Group Score 与 Accuracy 为何会反转排名？",
@@ -90,6 +92,8 @@
             'blog.title': 'Blog',
             'blog.viewall': 'View all',
             'blog.subtitle': 'Multimodal AI, evaluation protocols, and reproducible research',
+            'blog.title.third': "LLM Benchmark Contamination: A Paired Audit of Score Inflation",
+            'blog.excerpt.third': "How can you test whether an LLM benchmark score generalizes? Compare original and matched rewritten items, quantify paired score gaps, and separate warning signs from proof of training-data leakage.",
             'blog.title.second': "Video-MME-v2 Audio vs Frames Only: A Gemini Helium Model Card Audit",
             'blog.excerpt.second': "Can Gemini Helium and frames-only Video-MME-v2 scores be compared fairly? Audit the published group scores, input modalities and protocol metadata.",
             'blog.title.first': "Video-MME-v2 Group Score vs Accuracy: When Rankings Reverse",
@@ -416,6 +420,7 @@
      * ===================================================== */
     var BlogSystem = {
         posts: [
+            { titleKey: 'blog.title.third', slug: 'llm-benchmark-contamination-paired-audit', date: '2027-01-02', cat: 'research', excerptKey: 'blog.excerpt.third' },
             { titleKey: 'blog.title.second', slug: 'video-mme-v2-audio-vs-frames', date: '2027-01-01', cat: 'research', excerptKey: 'blog.excerpt.second' },
             { titleKey: 'blog.title.first', slug: 'multimodal-benchmark-comparability', date: '2026-12-31', cat: 'research', excerptKey: 'blog.excerpt.first' }
         ],
